@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Syne:wght@700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "DM Sans", "Syne", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* TechNova Design System */
+  --color-navy: #0F1C2E;
+  --color-navy-mid: #1A3A5C;
+  --color-navy-light: #2A4A70;
+  --color-teal: #00C9A7;
+  --color-teal-dim: #00A98A;
+  --color-white: #FFFFFF;
+  --color-off-white: #F7F8FA;
+  --color-surface: #EEF2F7;
+  --color-border: rgba(15, 28, 46, 0.12);
+  --color-border-strong: rgba(15, 28, 46, 0.25);
+  --color-text-primary: #0F1C2E;
+  --color-text-secondary: #4A5568;
+  --color-text-tertiary: #8A96A3;
+  --color-warn-bg: #FFF5F5;
+  --color-warn-text: #C53030;
+  --color-info-bg: #EBF8FF;
+  --color-info-text: #2B6CB0;
+  --color-success-bg: #F0FFF4;
+  --color-success-text: #276749;
+
+  /* Legacy mappings to keep build working */
+  --color-lilac: var(--color-off-white);
+  --color-teal-dark: var(--color-navy);
+  --color-orange: var(--color-teal);
+  --color-orange-hover: var(--color-teal-dim);
+  --color-highlight: #EFA3A0;
+  --color-card-blue: #9AA4BF;
+  --color-teal-muted: #176268;
+}
+
+@layer base {
+  body {
+    @apply bg-off-white text-text-primary font-sans antialiased;
+  }
+}
+
+@layer components {
+  .nav-active {
+    @apply border-l-[3px] border-teal bg-white/10 text-white;
+  }
+
+  .glass-backdrop {
+    @apply backdrop-blur-md bg-white/80;
+  }
+
+  .prose-sm {
+    @apply space-y-2;
+  }
+
+  .prose-sm p {
+    @apply mb-2 last:mb-0;
+  }
+
+  .prose-sm strong {
+    @apply font-bold text-navy;
+  }
+
+  .prose-sm ul {
+    @apply list-disc ml-4 space-y-1;
+  }
+}
+

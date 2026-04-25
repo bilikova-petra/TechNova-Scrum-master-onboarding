@@ -1,0 +1,10 @@
+{
+  "name": "TechNova SM Onboarding FAQ",
+  "description": "Internal onboarding tool for new Scrum Masters at TechNova, featuring organizational insights, team dynamics, and an AI-powered documentation assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "AI-powered FAQ assistance",
+    "Organizational topology mapping",
+    "Sprint cadence guidance"
+  ]
+}
